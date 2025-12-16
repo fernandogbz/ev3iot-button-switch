@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="led1_on">#FFA500</color>
+    <color name="led2_on">#3B82F6</color>
+    <color name="led_off">#1A1F2E</color>
+</resources>
