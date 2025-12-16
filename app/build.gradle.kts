@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.miprimerapp"
+    namespace = "com.example.ev3iot"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.miprimerapp"
+        applicationId = "com.example.ev3iot"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

@@ -1,4 +1,4 @@
-package com.example.miprimerapp
+package com.example.ev3iot
 
 import org.junit.Test
 
